@@ -4,16 +4,6 @@
   "version": "1.0.0",
   "license": "MIT",
   "main": "index.js",
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "^24.15.0"
-    },
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.9.1"
-    }
-  },
   "scripts": {
     "start": "tsc && node index.js",
     "lint": "oxlint index.ts",
@@ -28,8 +18,18 @@
     "typescript": "^5.7.2"
   },
   "devDependencies": {
-    "@evanpurkhiser/oxc-config": "^0.20.0",
+    "@evanpurkhiser/oxc-config": "^0.26.0",
     "oxfmt": "^0.47.0",
     "oxlint": "^1.62.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.9.1"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^24.15.0"
+    }
   }
 }
